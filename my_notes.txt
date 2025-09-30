@@ -1,0 +1,3 @@
+Primera nota personal: aprender Java.
+Segunda nota personal: practicar con archivos.
+Tercera nota personal: mejorar la lógica de programación.
